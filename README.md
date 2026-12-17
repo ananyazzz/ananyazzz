@@ -15,7 +15,7 @@
 
 ## About Me
 
-- **Entry-Level Data & AI Engineer** targeting **Data Analyst / BI**, **Analytics Engineering**, and **Junior Data Science / ML** roles.
+- **I am a CSE student(AI & ML) at SRMIST, Chennai** targeting **Data Analyst / BI**, **Analytics Engineering**, and **Junior Data Science / ML** roles.
 - I prioritize **engineering rigor and measurable impact**: auditing messy data before modeling, building deterministic verification loops around AI systems, and tying technical work directly to business outcomes.
 - **What I ship:** SQL & Power BI Star Schemas, local RAG/agent evaluation pipelines, PyTorch deep learning models, and real-time API-driven dashboards.
 
